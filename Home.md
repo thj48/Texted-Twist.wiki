@@ -9,7 +9,7 @@ Text Twist is a spin off or modern day scramble. In this game you are given seve
 
 This is the first screen you will see when the program is run.
 .
-
+![home](https://bitbucket.org/repo/rMR979/images/1626914111-home.PNG)
 ![home.PNG](https://bitbucket.org/repo/rMR979/images/1626914111-home.PNG)
 
 If you click the option to play, letters will automatically be generated and you will see this screen below.
